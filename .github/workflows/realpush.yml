@@ -1,0 +1,4 @@
+name: realpush
+on:/n  push:/n    branches: [main]
+jobs:/n  p:/n    runs-on: ubuntu-latest
+    steps:/n      - run: echo hello-from-runner
